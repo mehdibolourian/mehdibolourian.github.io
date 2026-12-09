@@ -4,26 +4,32 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mehdi Bolourian | Experiences</title>
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#151719" />
+  <script>
+    try { if (localStorage.getItem('academic-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}
+  </script>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
 
-<div class="hex-bg"></div>
-<!-- <div class="uw-watermark"></div> -->
 
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo">Mehdi Bolourian<span>.</span></a>
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
+    <a href="index.html" class="nav-logo">Mehdi Bolourian</a>
+    <ul class="nav-links" id="site-navigation">
+      <li><a href="index.html">Home</a></li>
       <li><a href="education.html">Education</a></li>
       <li><a href="publications.html">Publications</a></li>
-      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="experiences.html" class="active" aria-current="page">Experiences</a></li>
       <li><a href="awards.html">Awards</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle menu">
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" class="theme-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true" class="theme-moon"><path d="M20.5 15.4A9 9 0 0 1 8.6 3.5a9 9 0 1 0 11.9 11.9Z"/></svg><span class="theme-label">Light</span></button>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-navigation">
       <span></span><span></span><span></span>
-    </button>
+      </button>
+    </div>
   </div>
 </nav>
 
@@ -31,14 +37,13 @@
 <div class="page">
 
   <div class="page-header">
-    <p class="section-label">Experiences</p>
-    <!-- <h1>Experience</h1> -->
+    <h1>Experiences</h1>
     <p>Professional positions, teaching roles, and volunteery activities that have shaped my technical and collaborative skills.</p>
   </div>
 
   <!-- ── RESEARCH ── -->
-  <!-- <section style="margin-bottom:4rem;">
-    <p class="section-label">Research Experience</p>
+  <!-- <section>
+    <h2 class="section-label">Research Experience</h2>
     <div class="divider"></div>
 
     <div class="timeline">
@@ -47,7 +52,7 @@
         <div class="timeline-period">Sep 2022 — Present</div>
         <div class="timeline-title">PhD Researcher</div>
         <div class="timeline-org">
-          <a href="https://cs.uwaterloo.ca" target="_blank">University of Waterloo</a>
+          <a href="https://cs.uwaterloo.ca" target="_blank" rel="noopener noreferrer">University of Waterloo</a>
           &nbsp;·&nbsp; Lab / Group Name
         </div>
         <div class="timeline-desc">
@@ -70,7 +75,7 @@
         <div class="timeline-period">Sep 2019 — Aug 2021</div>
         <div class="timeline-title">MSc Researcher</div>
         <div class="timeline-org">
-          <a href="#" target="_blank">Previous University</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Previous University</a>
           &nbsp;·&nbsp; Machine Learning Lab
         </div>
         <div class="timeline-desc">
@@ -87,7 +92,7 @@
         <div class="timeline-period">May 2021 — Aug 2021</div>
         <div class="timeline-title">Research Intern</div>
         <div class="timeline-org">
-          <a href="#" target="_blank">Google Research</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Google Research</a>
           &nbsp;·&nbsp; Privacy &amp; Security Team · Mountain View, CA (Remote)
         </div>
         <div class="timeline-desc">
@@ -104,8 +109,8 @@
   </section> -->
 
   <!-- ── INDUSTRY ── -->
-  <section style="margin-bottom:4rem;">
-    <p class="section-label">Professional</p>
+  <section>
+    <h2 class="section-label">Professional</h2>
     <div class="divider"></div>
 
     <div class="timeline">
@@ -114,7 +119,7 @@
         <div class="timeline-period">Apr 2026 — May 2026</div>
         <div class="timeline-title">Computer Science Expert</div>
         <div class="timeline-org">
-          <a href="#" target="_blank">Mercor</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Mercor</a>
           &nbsp;·&nbsp; LLM Expert Training · San Francisco, CA (Remote - Contract)
         </div>
         <div class="timeline-desc">
@@ -132,7 +137,7 @@
         <div class="timeline-period">Mar 2022 — Sep 2023</div>
         <div class="timeline-title">Co-founder & CEO</div>
         <div class="timeline-org">
-          <a href="#" target="_blank">Toatech (Startup)</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Toatech (Startup)</a>
           &nbsp;·&nbsp; Intenet of Smart Home Appliances · Tehran, Iran (In-person)
         </div>
         <div class="timeline-desc">
@@ -152,7 +157,7 @@ actuation.
         <div class="timeline-period">Nov 2020 — Sep 2023</div>
         <div class="timeline-title">Team Lead, Electronics Engineer</div>
         <div class="timeline-org">
-          <a href="#" target="_blank">Deno Electronic</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Deno Electronic</a>
           &nbsp;·&nbsp; Smart home appliances &amp; Electronics · Tehran, Iran
         </div>
         <div class="timeline-desc">
@@ -174,8 +179,8 @@ actuation.
   </section>
 
   <!-- ── TEACHING ── -->
-  <section style="margin-bottom:4rem;">
-    <p class="section-label">Teaching &amp; Leadership</p>
+  <section>
+    <h2 class="section-label">Teaching &amp; Leadership</h2>
     <div class="divider"></div>
 
     <div class="timeline">
@@ -211,7 +216,7 @@ actuation.
 
   <!-- ── SERVICE ── -->
   <section>
-    <p class="section-label">Academic Voluntary Services</p>
+    <h2 class="section-label">Academic Voluntary Services</h2>
     <div class="divider"></div>
 
     <div class="card-grid">
@@ -245,9 +250,9 @@ actuation.
     <p class="footer-copy">© 2026 Mehdi Bolourian</p>
     <div class="footer-links">
       <a href="mailto:mehdibolourian@uwaterloo.ca">Email</a>
-      <a href="https://github.com/mehdibolourian" target="_blank">GitHub</a>
-      <a href="https://scholar.google.com/citations?user=DrrqHRkAAAAJ&hl=en" target="_blank">Scholar</a>
-      <a href="assets/cv.pdf" target="_blank">CV</a>
+      <a href="https://github.com/mehdibolourian" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=DrrqHRkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>
+      <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer">CV</a>
     </div>
   </div>
 </footer>

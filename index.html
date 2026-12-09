@@ -5,27 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mehdi Bolourian</title>
   <meta name="description" content="PhD Student in Computer Science at the University of Waterloo">
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#151719" />
+  <script>
+    try { if (localStorage.getItem('academic-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}
+  </script>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
 
-<div class="hex-bg"></div>
-<!-- <div class="uw-watermark"></div> -->
 
 <!-- ── NAV ── -->
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo">Mehdi Bolourian<span>.</span></a>
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
+    <a href="index.html" class="nav-logo">Mehdi Bolourian</a>
+    <ul class="nav-links" id="site-navigation">
+      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
       <li><a href="education.html">Education</a></li>
       <li><a href="publications.html">Publications</a></li>
       <li><a href="experiences.html">Experiences</a></li>
       <li><a href="awards.html">Awards</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle menu">
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" class="theme-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true" class="theme-moon"><path d="M20.5 15.4A9 9 0 0 1 8.6 3.5a9 9 0 1 0 11.9 11.9Z"/></svg><span class="theme-label">Light</span></button>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-navigation">
       <span></span><span></span><span></span>
-    </button>
+      </button>
+    </div>
   </div>
 </nav>
 
@@ -45,11 +51,11 @@
       <!-- <p class="hero-affil">Advised by Prof. Raouf Boutaba / Network Research Group</p> -->
 
       <div class="hero-links">
-        <a href="mailto:mbolourian@uwaterloo.ca" class="btn btn-primary">✉ Email Me</a>
-        <a href="assets/cv.pdf" class="btn btn-outline" target="_blank">CV</a>
-        <a href="https://scholar.google.com/citations?user=DrrqHRkAAAAJ&hl=en" class="btn btn-outline" target="_blank">Scholar</a>
-        <a href="https://github.com/mehdibolourian" class="btn btn-outline" target="_blank">GitHub</a>
-        <a href="https://linkedin.com/in/mehdibolourian" class="btn btn-outline" target="_blank">LinkedIn</a>
+        <a href="mailto:mbolourian@uwaterloo.ca" class="btn btn-primary">Email Me</a>
+        <a href="assets/cv.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer">CV</a>
+        <a href="https://scholar.google.com/citations?user=DrrqHRkAAAAJ&hl=en" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Scholar</a>
+        <a href="https://github.com/mehdibolourian" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/mehdibolourian" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </div>
 
@@ -84,12 +90,12 @@
   </div> -->
 
   <!-- ── ABOUT ── -->
-  <section style="margin-bottom: 4rem; max-width: 680px;">
-    <p class="section-label">About</p>
+  <section class="about-section">
+    <h2 class="section-label">About</h2>
     <div class="divider"></div>
-    <p style="font-size:1rem; color:var(--mid); line-height:1.8; margin-bottom:1.2rem;">
+    <p class="about-copy">
       I am a forth-year Ph.D. student in Computer Science at the
-      <a href="https://cs.uwaterloo.ca" target="_blank">University of Waterloo</a>,
+      <a href="https://cs.uwaterloo.ca" target="_blank" rel="noopener noreferrer">University of Waterloo</a>,
       where I work in the <strong>Network Research Group</strong> under the supervision of
       <a href="https://rboutaba.cs.uwaterloo.ca/">Prof. Raouf Boutaba</a>. I received a dual B.Sc. degree in electrical and computer engineering
       from Isfahan University of Technology, Iran, in 2020 and the M.Sc. degree in electrical engineering 
@@ -101,7 +107,7 @@
       and quantum key distribution networks.
     </p> -->
 
-    <p class="section-label" style="margin-bottom:0.5rem;">Research Interests</p>
+    <h2 class="section-label">Research Interests</h2>
     <div class="research-chips">
       <span class="chip">Non-convex Optimization</span>
       <span class="chip">Artificial Intelligence</span>
@@ -114,15 +120,15 @@
 
   <!-- ── NEWS ── -->
   <section>
-    <!-- <p class="section-label">News</p> -->
-    <h2 class="section-title">Recent <em>Updates</em></h2>
+    <!-- <h2 class="section-label">News</h2> -->
+    <h2 class="section-title">Recent Updates</h2>
 
     <div class="news-grid">
 
       <div class="news-item">
         <div class="news-date">Dec 2026</div>
         <div>
-          <span class="news-badge badge-pub">📄 Publication</span>
+          <span class="news-badge badge-pub">Publication</span>
           <p class="news-title">StratoQ accepted at IEEE INFOCOM 2027</p>
           <!-- <p class="news-desc">Joint work with collaborators at MIT and Google. Camera-ready due August 2025.</p> -->
         </div>
@@ -131,7 +137,7 @@
       <div class="news-item">
         <div class="news-date">Jul 2026</div>
         <div>
-          <span class="news-badge badge-pub">📄 Publication</span>
+          <span class="news-badge badge-pub">Publication</span>
           <p class="news-title">Co-authored paper on planning of MDI-QKD networks accepted at IEEE QCE 2026</p>
           <!-- <p class="news-desc">Joint work with collaborators at MIT and Google. Camera-ready due August 2025.</p> -->
         </div>
@@ -140,7 +146,7 @@
       <div class="news-item">
         <div class="news-date">May 2026</div>
         <div>
-          <span class="news-badge badge-service">🔍 Service</span>
+          <span class="news-badge badge-service">Service</span>
           <p class="news-title">Started serving as technical program committee member for ICOMIT 2026</p>
           <!-- <p class="news-desc">Also a sub-reviewer for CCS 2025 (Privacy Track).</p> -->
         </div>
@@ -149,7 +155,7 @@
       <div class="news-item">
         <div class="news-date">May 2026</div>
         <div>
-          <span class="news-badge badge-service">🎤 Talk</span>
+          <span class="news-badge badge-service">Talk</span>
           <p class="news-title">Presented my first PhD seminar on 5Guard</p>
           <!-- <p class="news-desc">Also a sub-reviewer for CCS 2025 (Privacy Track).</p> -->
         </div>
@@ -158,7 +164,7 @@
       <div class="news-item">
         <div class="news-date">Apr 2026</div>
         <div>
-          <span class="news-badge badge-news">📌 Update</span>
+          <span class="news-badge badge-news">Update</span>
           <p class="news-title">Joined Mercor AI as a Computer Science Expert on a contract offer</p>
           <!-- <p class="news-desc">Advancing to candidacy. Thesis proposal scheduled for Winter 2025.</p> -->
         </div>
@@ -167,7 +173,7 @@
       <div class="news-item">
         <div class="news-date">Apr 2026</div>
         <div>
-          <span class="news-badge badge-pub">📄 Publication</span>
+          <span class="news-badge badge-pub">Publication</span>
           <p class="news-title">5Guard published in IEEE TMC</p>
           <!-- <p class="news-desc">Joint work with collaborators at MIT and Google. Camera-ready due August 2025.</p> -->
         </div>
@@ -176,7 +182,7 @@
       <div class="news-item">
         <div class="news-date">Dec 2025</div>
         <div>
-          <span class="news-badge badge-service">🔍 Service</span>
+          <span class="news-badge badge-service">Service</span>
           <p class="news-title">Started serving as technical program committee member for IEEE GLOBECOM 2026</p>
           <!-- <p class="news-desc">Also a sub-reviewer for CCS 2025 (Privacy Track).</p> -->
         </div>
@@ -185,7 +191,7 @@
       <!-- <div class="news-item">
         <div class="news-date">May 2025</div>
         <div>
-          <span class="news-badge badge-award">🏆 Award</span>
+          <span class="news-badge badge-award">Award</span>
           <p class="news-title">Recipient of the NSERC Doctoral Scholarship (PGS-D) 2025–2027</p>
           <p class="news-desc">Awarded $21,000/year by the Natural Sciences and Engineering Research Council of Canada.</p>
         </div>
@@ -194,7 +200,7 @@
       <div class="news-item">
         <div class="news-date">Apr 2025</div>
         <div>
-          <span class="news-badge badge-talk">🎤 Talk</span>
+          <span class="news-badge badge-talk">Talk</span>
           <p class="news-title">Invited talk at the CrySP Speaker Series, University of Waterloo</p>
           <p class="news-desc">Presented ongoing work on differential privacy guarantees in non-i.i.d. settings.</p>
         </div>
@@ -203,7 +209,7 @@
       <div class="news-item">
         <div class="news-date">Mar 2025</div>
         <div>
-          <span class="news-badge badge-pub">📄 Publication</span>
+          <span class="news-badge badge-pub">Publication</span>
           <p class="news-title">Preprint: "Byzantine-Resilient Aggregation with Graph Structure" — arXiv:2503.12345</p>
           <p class="news-desc">Under review at ICML 2025. Code available on GitHub.</p>
         </div>
@@ -212,7 +218,7 @@
       <div class="news-item">
         <div class="news-date">Jan 2025</div>
         <div>
-          <span class="news-badge badge-service">🔍 Service</span>
+          <span class="news-badge badge-service">Service</span>
           <p class="news-title">Serving as reviewer for ICML 2025, ICLR 2025, and IEEE S&amp;P 2025</p>
           <p class="news-desc">Also a sub-reviewer for CCS 2025 (Privacy Track).</p>
         </div>
@@ -221,7 +227,7 @@
       <div class="news-item">
         <div class="news-date">Nov 2024</div>
         <div>
-          <span class="news-badge badge-pub">📄 Publication</span>
+          <span class="news-badge badge-pub">Publication</span>
           <p class="news-title">Paper published in IEEE Transactions on Information Forensics and Security</p>
           <p class="news-desc">"Quantifying Membership Inference Risk in Graph-Structured Data" — Vol. 19, pp. 8120–8134.</p>
         </div>
@@ -230,7 +236,7 @@
       <div class="news-item">
         <div class="news-date">Sep 2024</div>
         <div>
-          <span class="news-badge badge-news">📌 Update</span>
+          <span class="news-badge badge-news">Update</span>
           <p class="news-title">Started third year of PhD — passed comprehensive examination with distinction</p>
           <p class="news-desc">Advancing to candidacy. Thesis proposal scheduled for Winter 2025.</p>
         </div>
@@ -239,7 +245,7 @@
       <div class="news-item">
         <div class="news-date">Jun 2024</div>
         <div>
-          <span class="news-badge badge-award">🏆 Award</span>
+          <span class="news-badge badge-award">Award</span>
           <p class="news-title">Best Paper Award at PrivacyML Workshop @ ICML 2024</p>
           <p class="news-desc">Recognized among 87 submitted papers for "outstanding contribution to privacy in ML."</p>
         </div>
@@ -257,9 +263,9 @@
     <p class="footer-copy">© 2026 Mehdi Bolourian</p>
     <div class="footer-links">
       <a href="mailto:mehdibolourian@uwaterloo.ca">Email</a>
-      <a href="https://github.com/mehdibolourian" target="_blank">GitHub</a>
-      <a href="https://scholar.google.com/citations?user=DrrqHRkAAAAJ&hl=en" target="_blank">Scholar</a>
-      <a href="assets/cv.pdf" target="_blank">CV</a>
+      <a href="https://github.com/mehdibolourian" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=DrrqHRkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>
+      <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer">CV</a>
     </div>
   </div>
 </footer>

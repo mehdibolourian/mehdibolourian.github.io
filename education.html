@@ -4,26 +4,32 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mehdi Bolourian | Education</title>
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#151719" />
+  <script>
+    try { if (localStorage.getItem('academic-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}
+  </script>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
 
-<div class="hex-bg"></div>
-<!-- <div class="uw-watermark"></div> -->
 
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo">Mehdi Bolourian<span>.</span></a>
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="education.html">Education</a></li>
+    <a href="index.html" class="nav-logo">Mehdi Bolourian</a>
+    <ul class="nav-links" id="site-navigation">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html" class="active" aria-current="page">Education</a></li>
       <li><a href="publications.html">Publications</a></li>
       <li><a href="experiences.html">Experiences</a></li>
       <li><a href="awards.html">Awards</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle menu">
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" class="theme-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true" class="theme-moon"><path d="M20.5 15.4A9 9 0 0 1 8.6 3.5a9 9 0 1 0 11.9 11.9Z"/></svg><span class="theme-label">Light</span></button>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-navigation">
       <span></span><span></span><span></span>
-    </button>
+      </button>
+    </div>
   </div>
 </nav>
 
@@ -31,14 +37,13 @@
 <div class="page">
 
   <div class="page-header">
-    <p class="section-label">Education</p>
-    <!-- <h1>Education</h1> -->
+    <h1>Education</h1>
     <p>A record of my academic journey, thesis work, and the institutions that shaped my research life.</p>
   </div>
 
   <!-- ── DEGREES ── -->
-  <section style="margin-bottom:4rem;">
-    <p class="section-label">Degrees</p>
+  <section>
+    <h2 class="section-label">Degrees</h2>
     <div class="divider"></div>
 
     <div class="timeline">
@@ -47,7 +52,7 @@
         <div class="timeline-period">2023 — Present</div>
         <div class="timeline-title">Doctor of Philosophy (PhD), Computer Science (GPA: 91.8/100)</div>
         <div class="timeline-org">
-          <a href="https://cs.uwaterloo.ca" target="_blank">University of Waterloo</a>
+          <a href="https://cs.uwaterloo.ca" target="_blank" rel="noopener noreferrer">University of Waterloo</a>
           &nbsp;·&nbsp; Waterloo, ON, Canada
         </div>
         <div class="timeline-desc">
@@ -69,7 +74,7 @@
         <div class="timeline-period">2020 — 2022</div>
         <div class="timeline-title">Master of Science (MSc), Computer Science (GPA: 18.03/20)</div>
         <div class="timeline-org">
-          <a href="#" target="_blank">Sharif University of Technology</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Sharif University of Technology</a>
           &nbsp;·&nbsp; Tehran, Iran
         </div>
         <div class="timeline-desc">
@@ -96,7 +101,7 @@
         <div class="timeline-period">2017 — 2020</div>
         <div class="timeline-title">Bachelor of Science (BSc), Computer Engineering (GPA: 18.75/20)</div>
         <div class="timeline-org">
-          <a href="#" target="_blank">Isfahan University of Technology</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Isfahan University of Technology</a>
           &nbsp;·&nbsp; Isfahan, Iran
         </div>
         <div class="timeline-desc">
@@ -112,7 +117,7 @@
         <div class="timeline-period">2015 — 2020</div>
         <div class="timeline-title">Bachelor of Science (BSc), Electrical Engineering (GPA: 18.75/20)</div>
         <div class="timeline-org">
-          <a href="#" target="_blank">Isfahan University of Technology</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Isfahan University of Technology</a>
           &nbsp;·&nbsp; Isfahan, Iran
         </div>
         <div class="timeline-desc">
@@ -130,49 +135,49 @@
   </section>
 
   <!-- ── SELECTED COURSES ──
-  <section style="margin-bottom:4rem;">
-    <p class="section-label">Graduate Coursework</p>
+  <section>
+    <h2 class="section-label">Graduate Coursework</h2>
     <div class="divider"></div>
 
     <div class="card-grid">
 
       <div class="card">
-        <div class="card-icon">📐</div>
+        <div class="card-icon" aria-hidden="true">📐</div>
         <div class="card-title">CS 860 — Advanced Topics in Algorithms</div>
         <div class="card-org">University of Waterloo &nbsp;·&nbsp; Winter 2023</div>
         <div class="card-desc">Approximation algorithms, online algorithms, streaming algorithms, and competitive analysis with a research-oriented focus.</div>
       </div>
 
       <div class="card">
-        <div class="card-icon">🔐</div>
+        <div class="card-icon" aria-hidden="true">🔐</div>
         <div class="card-title">CS 858 — Privacy in Machine Learning</div>
         <div class="card-org">University of Waterloo &nbsp;·&nbsp; Fall 2022</div>
         <div class="card-desc">Membership inference, model inversion, differential privacy mechanisms, and the theory of privacy-utility trade-offs in modern ML systems.</div>
       </div>
 
       <div class="card">
-        <div class="card-icon">⚙️</div>
+        <div class="card-icon" aria-hidden="true">⚙️</div>
         <div class="card-title">CO 663 — Convex Optimization</div>
         <div class="card-org">University of Waterloo &nbsp;·&nbsp; Fall 2022</div>
         <div class="card-desc">Convex sets, duality theory, gradient methods, proximal algorithms, and applications to large-scale machine learning.</div>
       </div>
 
       <div class="card">
-        <div class="card-icon">🔀</div>
+        <div class="card-icon" aria-hidden="true">🔀</div>
         <div class="card-title">CS 854 — Advanced Distributed Computing</div>
         <div class="card-org">University of Waterloo &nbsp;·&nbsp; Winter 2022</div>
         <div class="card-desc">Byzantine fault tolerance, consensus protocols, CAP theorem, and the theory of distributed learning.</div>
       </div>
 
       <div class="card">
-        <div class="card-icon">🎲</div>
+        <div class="card-icon" aria-hidden="true">🎲</div>
         <div class="card-title">CS 761 — Randomized Algorithms</div>
         <div class="card-org">University of Waterloo &nbsp;·&nbsp; Fall 2022</div>
         <div class="card-desc">Probabilistic analysis, randomized data structures, hashing, sketching, and Markov chain Monte Carlo methods.</div>
       </div>
 
       <div class="card">
-        <div class="card-icon">🔑</div>
+        <div class="card-icon" aria-hidden="true">🔑</div>
         <div class="card-title">CS 758 — Cryptography</div>
         <div class="card-org">University of Waterloo &nbsp;·&nbsp; Winter 2023</div>
         <div class="card-desc">Foundations of modern cryptography: secret sharing, zero-knowledge proofs, homomorphic encryption, and MPC protocols.</div>
@@ -183,7 +188,7 @@
 
   <!-- ── CERTIFICATIONS / SCHOOLS ── -->
   <!-- <section>
-    <p class="section-label">Schools &amp; Certificates</p>
+    <h2 class="section-label">Schools &amp; Certificates</h2>
     <div class="divider"></div>
 
     <div class="timeline">
@@ -213,9 +218,9 @@
     <p class="footer-copy">© 2026 Mehdi Bolourian</p>
     <div class="footer-links">
       <a href="mailto:mehdibolourian@uwaterloo.ca">Email</a>
-      <a href="https://github.com/mehdibolourian" target="_blank">GitHub</a>
-      <a href="https://scholar.google.com/citations?user=DrrqHRkAAAAJ&hl=en" target="_blank">Scholar</a>
-      <a href="assets/cv.pdf" target="_blank">CV</a>
+      <a href="https://github.com/mehdibolourian" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=DrrqHRkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>
+      <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer">CV</a>
     </div>
   </div>
 </footer>
